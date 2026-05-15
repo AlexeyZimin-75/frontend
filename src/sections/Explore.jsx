@@ -21,7 +21,7 @@ const Explore = () => {
         className={`${styles.innerWidth} mx-auto flex flex-col`}
       >
         <TitleText
-          title={<>Выберите правильный путь <br className="md:block hidden" /> to explore</>}
+          title={<>Где бы не находился ваш сервер <br className="md:block hidden" /> мы сможем до него достучаться</>}
           textStyles="text-center"
         />
         <div className="mt-[50px] flex lg:flex-row flex-col min-h-[70vh] gap-5">

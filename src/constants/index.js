@@ -1,70 +1,71 @@
 export const exploreWorlds = [
   {
     id: 'world-1',
-    imgUrl: '/planet-01.png',
-    title: 'The Hogwarts',
+    imgUrl: '/planet-01.png', // Позже заменишь на иконку сервера или флаг
+    title: 'Европа (Франкфурт)',
   },
   {
     id: 'world-2',
     imgUrl: '/planet-02.png',
-    title: 'The Upside Down',
+    title: 'Северная Америка',
   },
   {
     id: 'world-3',
     imgUrl: '/planet-03.png',
-    title: 'Kadirojo Permai',
+    title: 'Азия (Токио)',
   },
   {
     id: 'world-4',
     imgUrl: '/planet-04.png',
-    title: 'Paradise Island',
+    title: 'Ближний Восток',
   },
   {
     id: 'world-5',
     imgUrl: '/planet-05.png',
-    title: 'Hawkins Labs',
+    title: 'Латинская Америка',
   },
 ];
 
 export const startingFeatures = [
-  'Find a world that suits you and you want to enter',
-  'Enter the world by reading basmalah to be safe',
-  'No need to beat around the bush, just stay on the gas and have fun',
+  'Зарегистрируйте свой аккаунт в системе за пару секунд',
+  'Добавьте URL вашего ресурса, название и ваш юзернейм в тг',
+  'Получайте мгновенные отчеты и уведомления о состоянии ваших серверов',
 ];
 
 export const newFeatures = [
   {
-    imgUrl: '/vrpano.svg',
-    title: 'A new world',
+    imgUrl: './public/telegram (1).png',
+    title: 'Telegram Bot',
     subtitle:
-        'we have the latest update with new world for you to try never mind',
+        'Теперь вы можете привязать свой Telegram и получать алерты о падении серверов в реальном времени.',
   },
   {
-    imgUrl: '/headset.svg',
-    title: 'More realistic',
+    imgUrl: './public/right-chevron.png',
+    title: 'Redis Speed',
     subtitle:
-        'In the latest update, your eyes are narrow, making the world more realistic than ever',
+        'Мы внедрили кэширование через Redis, что позволило сократить время отклика панели до минимума.',
   },
 ];
 
 export const insights = [
   {
     imgUrl: '/planet-06.png',
-    title: 'The launch of the Metaverse makes Elon musk ketar-ketir',
+    title: 'Почему 99.9% Uptime — это стандарт современного бизнеса',
     subtitle:
-        'Magna etiam tempor orci eu lobortis elementum nibh tellus molestie. Diam maecenas sed enim ut sem viverra alique.',
+        'Разбираемся, как мониторинг помогает избежать потерь прибыли и удерживать доверие ваших клиентов.',
   },
-  {
+
+    {
     imgUrl: '/planet-07.png',
-    title: '7 tips to easily master the madness of the Metaverse',
+    title: 'Оптимизация очередей: как Celery справляется с тысячами задач',
     subtitle:
-        'Vitae congue eu consequat ac felis donec. Et magnis dis parturient montes nascetur ridiculus mus. Convallis tellus id interdum',
+        'Технический разбор архитектуры нашего сервиса и того, как мы обеспечиваем проверку ресурсов без задержек.',
   },
   {
     imgUrl: '/planet-08.png',
-    title: 'With one platform you can explore the whole world virtually',
+    title: 'Единая панель управления для всей вашей инфраструктуры',
     subtitle:
-        'Quam quisque id diam vel quam elementum. Viverra nam libero justo laoreet sit amet cursus sit. Mauris in aliquam sem',
+        'Больше не нужно переключаться между вкладками. Все ваши сайты, API и базы данных в одном интерфейсе.',
   },
 ];
 

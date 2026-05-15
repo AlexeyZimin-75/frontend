@@ -16,7 +16,7 @@ const World = () => (
       className={`${styles.innerWidth} mx-auto flex flex-col`}
     >
 
-      <TypingText title="мощнейшие инструменты" textStyles="text-center" />
+      <TypingText title="| Мощнейшие инструменты" textStyles="text-center" />
       <TitleText
         title={(
           <>Вы можете проверять свои сервера по всему миру, а мы пришлем ответ, что всё работает
@@ -32,7 +32,7 @@ const World = () => (
         <img src="/map.png" alt="map" className="w-full h-full object-cover" />
 
         <div className="absolute bottom-20 right-20 w-[70px] h-[70px] p-[6px] rounded-full bg-[#5D6680]">
-          <img src="people-01.png" alt="people" className="w-full h-full" />
+          <img src="/people-01.png" alt="people" className="w-full h-full" />
         </div>
 
         <div className="absolute top-10 left-20 w-[70px] h-[70px] p-[6px] rounded-full bg-[#5D6680]">
@@ -40,7 +40,7 @@ const World = () => (
         </div>
 
         <div className="absolute top-1/2 left-[45%] w-[70px] h-[70px] p-[6px] rounded-full bg-[#5D6680]">
-          <img src="people-03.png" alt="people" className="w-full h-full" />
+          <img src="/people-03.png" alt="people" className="w-full h-full" />
         </div>
       </motion.div>
     </motion.div>

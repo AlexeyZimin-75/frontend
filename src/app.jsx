@@ -1,28 +1,41 @@
-import { Footer, Navbar } from './components';
-import { About, Explore, Feedback, GetStarted, Hero, Insights, WhatsNew, World } from './sections';
+import React, { useContext } from 'react';
+import { BrowserRouter as Router, Routes, Route, Navigate } from 'react-router-dom';
+import { AuthProvider, AuthContext } from './context/AuthContext';
+
+import LandingPage from './LandingPage';
+import Login from './Login';
+import Register from './Register'; // Импортируем компонент
+import Dashboard from './Dashboard';
+import Developer from './sections/Developer';
+
+const ProtectedRoute = ({ children }) => {
+  const { isAuthenticated } = useContext(AuthContext);
+  return isAuthenticated ? children : <Navigate to="/login" />;
+};
 
 const App = () => (
-  <div className="bg-primary-black overflow-hidden">
-    <Navbar />
-    <Hero />
-    <div className="relative">
-      <About />
-      <div className="gradient-03 z-0" />
-      <Explore />
-    </div>
-    <div className="relative">
-      <GetStarted />
-      <div className="gradient-04 z-0" />
-      <WhatsNew />
-    </div>
-    <World />
-    <div className="relative">
-      <Insights />
-      <div className="gradient-04 z-0" />
-      <Feedback />
-    </div>
-    <Footer />
-  </div>
+  <Router>
+    <AuthProvider>
+      <div className="bg-primary-black overflow-hidden min-h-screen">
+        <Routes>
+          <Route path="/" element={<LandingPage />} />
+          <Route path="/login" element={<Login />} />
+          <Route path="/register" element={<Register />} /> {/* Добавляем роут */}
+            <Route path="/developer" element={<Developer />} />
+
+          <Route
+            path="/dashboard"
+            element={
+              <ProtectedRoute>
+                <Dashboard />
+              </ProtectedRoute>
+            }
+          />
+          <Route path="*" element={<Navigate to="/" />} />
+        </Routes>
+      </div>
+    </AuthProvider>
+  </Router>
 );
 
 export default App;
